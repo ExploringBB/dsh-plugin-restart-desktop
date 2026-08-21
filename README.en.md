@@ -11,7 +11,7 @@ Nothing more. Tiny codebase, single behavior — great for:
 
 ## Screenshot
 
-![English UI demo](demo-EN.png)
+<p align="center"><img src="demo-EN.png" alt="English UI demo"></p>
 
 > Above: the button in the English UI (in the sidebar settings row, right of the gear; hover shows the "Restart Desktop" tooltip).
 > The Chinese-UI screenshot lives in the [Chinese README](README.md).

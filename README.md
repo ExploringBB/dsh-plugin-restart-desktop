@@ -11,7 +11,7 @@
 
 ## 界面预览
 
-![中文界面演示](demo.png)
+<p align="center"><img src="demo.png" alt="中文界面演示"></p>
 
 > 上图：中文语言下的按钮效果（位于左下角设置行、齿轮右侧，悬停显示「重启Desktop」提示）。
 > 切换为 English 后的效果见 [英文版 README](README.en.md) 中的截图。
