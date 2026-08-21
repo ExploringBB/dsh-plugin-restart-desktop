@@ -1,0 +1,11 @@
+# dsh-plugin-restart-desktop bundle patch.
+#
+# One host entry inserted into the loader tree: the restartDesktop Typert
+# Remote service. The browser half is discovered automatically from the
+# `dsh.client` declaration in package.json.
+#
+# NOTE: entries are added via an `insert` list (top-level `- id: ...` rows are
+# overrides and are dropped when the id does not already exist).
+- insert:
+    - id: restart-desktop
+      name: dsh-plugin-restart-desktop

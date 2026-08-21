@@ -1,0 +1,7 @@
+# dependencies / build output
+node_modules/
+*.log
+npm-debug.log*
+
+# workspace-only convenience file (not part of the published plugin)
+一键重启DSH Desktop的侧边栏按钮插件
